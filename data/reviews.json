@@ -1429,7 +1429,7 @@
 ]
 },
 "352000000119": {
-"fetched": "2026-11-26",
+"fetched": "2026-12-03",
 "items": []
 },
 "357000000108": {
@@ -1818,6 +1818,62 @@
 "402000000123": {
 "fetched": "2026-11-28",
 "items": []
+},
+"403000000121": {
+"fetched": "2026-12-03",
+"items": [
+{
+"by": "대전 노은맘들의 수다방",
+"date": "",
+"desc": "토스페이스페이를 지역화폐카드로 등록하면 페이스페이포인트, 지역화폐 캐시백 둘다 가능하는한가요? 사용해보신분 계실까요",
+"link": "https://cafe.naver.com/djnoen/1350231",
+"src": "카페",
+"title": "토스페이스페이를 지역화폐카드로 결제"
+},
+{
+"by": "반시르의 돈 읽는 시간",
+"date": "20261202",
+"desc": "이번 달 경기지역화폐 수원페이 충전은 잘하셨나요? 이번에도 와이프와 둘 다 충전에 성공했습니다.... 반시르의 생각 12월 수원페이 충전 후기 요약 . 이번에도 약 30분 만에 인센티브 소진 - 12월 1일 오전 9",
+"link": "https://blog.naver.com/sin1735/224500681392",
+"src": "블로그",
+"thumb": "https://blogthumb.pstatic.net/MjAyNjEyMDJfMTAw/MDAxNzk2MTYxMTY3NTkx.632TeIQPgow7yCSCqVdI0iu66ZAzZ2d2Q9Z7bEz8u2wg.egnw73t3eZPpiZ1I2PitjWrtANk6_MO6dQHSwP4gll0g.PNG/%BC%F6%BF%F8%C6%E4%C0%CC%BC%BA%B0%F8.png?type=w2",
+"title": "12월 경기지역화폐 수원페이 후기, '30분 컷' 이게 맞을까"
+},
+{
+"by": "병점맘 스토리",
+"date": "",
+"desc": "지역화폐 되는 정육점 알려주세요 신선하고 가격대 착한곳이요^^",
+"link": "https://cafe.naver.com/bgga/1107616",
+"src": "카페",
+"title": "지역화폐 되는 정육점"
+},
+{
+"by": "아들넷 엄마의 생존기",
+"date": "20261202",
+"desc": "결제선생 학원비 결제 후기 총평 결제선생으로 학원비를 결제해도 화성지역화폐 캐시백을 받을 수 있을까 궁금했는데, 직접 해보니 3만원이 정상적으로 적립됐다. 혹시 나처럼 결제선생으로 학원비를...",
+"link": "https://blog.naver.com/seul2546/224501002649",
+"src": "블로그",
+"thumb": "https://blogthumb.pstatic.net/MjAyNjEyMDJfMjg3/MDAxNzk2MTc4NzgzMjgz.1ZOIO_NRIpmROCtjnHT89VgrWeqjEnB87cx-QN_-VKwg.xY3Q4hfE4xlRHYAOyP7GeK3HhLDW8-rNUue_-iE6jDgg.PNG/900_file_00000000c6948211af56682d6382814a.png?type=w2",
+"title": "결제선생으로 학원비 결제해도 코리요 그랜드 페스티벌 캐시백 받...."
+},
+{
+"by": "다이렉트 결혼준비",
+"date": "",
+"desc": "오일맵에서 내 주변 최저가랑 지역화폐되는 주유소 알려주는데 좋네여 기름넣으실분들 참고하세요~~",
+"link": "https://cafe.naver.com/directwedding/9240833",
+"src": "카페",
+"title": "지역화폐되는 주유소 찾기 ㅎㅎ"
+},
+{
+"by": "고람의 경제적 자유",
+"date": "20261201",
+"desc": "화성페이(화성특례시 지역화폐) 캐시백 이벤트 및 결제선생 지역화폐 후기에 대해 알아보겠습니다. 화성페이 캐시백 이벤트 및 결제선생 지역화폐 후기 1. 화성페이(화성특례시 지역화폐) 캐시백...",
+"link": "https://blog.naver.com/theollie/224500404926",
+"src": "블로그",
+"thumb": "https://blogthumb.pstatic.net/MjAyNjEyMDFfMTM5/MDAxNzk2MTMyMjkwODk4._4KU5QjCgpdK2mM3CZ_Se_nGou94pdcL0Xxo8j6LNNMg.Pv26Rt6VpnFstTvO1caYKWY48lDzNFfJ5Y11G2qxClcg.PNG/2.png?type=w2",
+"title": "화성페이 화성특례시 지역화폐 캐시백 이벤트(결제선생 지역화폐 ...."
+}
+]
 },
 "403000000142": {
 "fetched": "2026-11-28",
@@ -5063,7 +5119,7 @@
 "items": []
 },
 "642000000709": {
-"fetched": "2026-11-25",
+"fetched": "2026-12-03",
 "items": []
 },
 "642000000715": {
