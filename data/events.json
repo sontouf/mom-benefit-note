@@ -1,4 +1,5 @@
 [
+{"date": "2026-12-07", "fields": ["target_text", "content"], "id": "481000000122", "name": "국가보훈대상자 수당 및 사망위로금 지원", "type": "updated"},
 {"date": "2026-12-05", "fields": ["how"], "id": "356000000101", "name": "A인천서해구)산모신생아 건강관리 본인부담금 지원", "type": "updated"},
 {"date": "2026-12-05", "fields": ["target_text", "content", "how"], "id": "319000000162", "name": "동작구 산모신생아 건강관리 본인부담금 지원", "type": "updated"},
 {"date": "2026-12-05", "fields": ["deadline_text"], "id": "554000000209", "name": "광주시 산후조리비 지원", "type": "updated"},
