@@ -1,4 +1,13 @@
 [
+{"date": "2026-12-18", "id": "628000000176", "name": "인천 전세보증금반환보증 보증료 지원", "type": "new"},
+{"date": "2026-12-18", "fields": ["how"], "id": "312000000315", "name": "서대문구 아빠 육아휴직장려금", "type": "updated"},
+{"date": "2026-12-18", "fields": ["deadline_text"], "id": "392000000111", "name": "동두천시 초등학생 입학축하금 지원", "type": "updated"},
+{"date": "2026-12-18", "fields": ["target_text", "criteria", "content", "how", "deadline_text"], "id": "119200000056", "name": "안전복지형 연근해어선 기반구축", "type": "updated"},
+{"date": "2026-12-18", "id": "O00027400003", "name": "전남개발공사 시지역(무안,광양) 만원주택 공급", "type": "new"},
+{"date": "2026-12-18", "fields": ["content"], "id": "O00109100008", "name": "석면피해자 건강관리서비스", "type": "updated"},
+{"date": "2026-12-18", "fields": ["target_text", "content", "how"], "id": "306000000224", "name": "중랑 미취업 청년 자격증 응시료 지원", "type": "updated"},
+{"date": "2026-12-18", "fields": ["target_text", "content", "apply_url"], "id": "306000000228", "name": "자치회관 수강료 및 사용료 감면 지원", "type": "updated"},
+{"date": "2026-12-18", "id": "478100000037", "name": "고추 포장재 지원", "type": "new"},
 {"date": "2026-12-17", "fields": ["name"], "id": "O00043900003", "name": "[모집종료] 2026년 경기도 장애인 평생교육이용권 지원(우수이용자[2차] 모집)", "type": "updated"},
 {"date": "2026-12-17", "fields": ["criteria", "how"], "id": "WII000000520", "name": "중도시각장애인 재활훈련 지원", "type": "updated"},
 {"date": "2026-12-17", "fields": ["deadline_text"], "id": "507000000757", "name": "다문화가족 초·중·고등학생 자녀 학원비 지원", "type": "updated"},
