@@ -1,4 +1,10 @@
 [
+{"date": "2026-12-19", "fields": ["content", "how"], "id": "359000000113", "name": "「동구 맘택시 운영 사업」 교통비 지원 신청", "type": "updated"},
+{"date": "2026-12-19", "fields": ["target_text", "content"], "id": "506000000117", "name": "효행수당 지급", "type": "updated"},
+{"date": "2026-12-19", "fields": ["content", "deadline_text", "apply_url"], "id": "306000000223", "name": "망우역사문화공원 천체관측 프로그램 안내", "type": "updated"},
+{"date": "2026-12-19", "id": "353000000199", "name": "[남동구] 난임부부 시술 개인약제비 지원(시술 후 원외약제비 청구)", "type": "new"},
+{"date": "2026-12-19", "id": "329000000109", "name": "부산진구 교복구입비 지원", "type": "removed"},
+{"date": "2026-12-19", "id": "329000000113", "name": "부산진구 초등학교 입학지원금 지원", "type": "removed"},
 {"date": "2026-12-18", "id": "628000000176", "name": "인천 전세보증금반환보증 보증료 지원", "type": "new"},
 {"date": "2026-12-18", "fields": ["how"], "id": "312000000315", "name": "서대문구 아빠 육아휴직장려금", "type": "updated"},
 {"date": "2026-12-18", "fields": ["deadline_text"], "id": "392000000111", "name": "동두천시 초등학생 입학축하금 지원", "type": "updated"},
