@@ -1,4 +1,8 @@
 [
+{"date": "2026-12-23", "fields": ["target_text"], "id": "480000000122", "name": "전입축하 지원금", "type": "updated"},
+{"date": "2026-12-23", "fields": ["deadline_text"], "id": "554000000208", "name": "광주시 임신축하금 지원", "type": "updated"},
+{"date": "2026-12-23", "id": "312000000125", "name": "임신축하금 지원", "type": "removed"},
+{"date": "2026-12-23", "id": "570000000104", "name": "여주시 아빠 육아휴직 장려금 지원", "type": "removed"},
 {"date": "2026-12-22", "fields": ["how"], "id": "647000000186", "name": "경상북도 35세 이상 산모 의료비 지원", "type": "updated"},
 {"date": "2026-12-22", "fields": ["target_text", "how"], "id": "569000000393", "name": "청년월세 지원사업 변경신청(세종시 거주)", "type": "updated"},
 {"date": "2026-12-22", "fields": ["target_text", "criteria"], "id": "SD0000019989", "name": "특허료·등록료 및 수수료의 감면", "type": "updated"},
