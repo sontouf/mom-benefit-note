@@ -1,4 +1,13 @@
 [
+{"date": "2026-12-24", "fields": ["target_text", "content"], "id": "394000000129", "name": "출산·양육 지원", "type": "updated"},
+{"date": "2026-12-24", "fields": ["how"], "id": "647000000108", "name": "경상북도세자녀이상가족진료비지원(모자보건)", "type": "updated"},
+{"date": "2026-12-24", "fields": ["apply_url"], "id": "405000000661", "name": "용인시 청년 학자금대출 신용회복 지원", "type": "updated"},
+{"date": "2026-12-24", "fields": ["apply_url"], "id": "401000000499", "name": "동네관리소 공구 대여 지원", "type": "updated"},
+{"date": "2026-12-24", "id": "401000000507", "name": "시흥시 관내 대학생 지원금", "type": "new"},
+{"date": "2026-12-24", "fields": ["target_text", "content", "how"], "id": "554000000209", "name": "광주시 산후조리비 지원", "type": "updated"},
+{"date": "2026-12-24", "fields": ["target_text", "content", "how", "deadline_text"], "id": "554000000208", "name": "광주시 임신축하금 지원", "type": "updated"},
+{"date": "2026-12-24", "id": "401000000120", "name": "시흥형 기본교통비 지원 확대(시흥패스+(플러스))", "type": "removed"},
+{"date": "2026-12-24", "id": "401000000496", "name": "소규모 점포 경영개선 지원", "type": "removed"},
 {"date": "2026-12-23", "fields": ["target_text"], "id": "480000000122", "name": "전입축하 지원금", "type": "updated"},
 {"date": "2026-12-23", "fields": ["deadline_text"], "id": "554000000208", "name": "광주시 임신축하금 지원", "type": "updated"},
 {"date": "2026-12-23", "id": "312000000125", "name": "임신축하금 지원", "type": "removed"},
