@@ -1,4 +1,5 @@
 [
+{"date": "2026-12-26", "id": "401000000493", "name": "유축기 대여 서비스", "type": "new"},
 {"date": "2026-12-25", "id": "B55365500002", "name": "저소득층 치과치료비 지원", "type": "new"},
 {"date": "2026-12-25", "fields": ["target_text", "content", "how"], "id": "509000000117", "name": "산후 조리비 지원", "type": "updated"},
 {"date": "2026-12-25", "fields": ["name", "target_text", "content", "how", "deadline_text"], "id": "305000000286", "name": "임산부 및 배우자 백일해 예방접종 지원", "type": "updated"},
